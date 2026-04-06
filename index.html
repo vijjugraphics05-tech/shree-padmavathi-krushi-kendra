@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shri Padmavati Krushi Aushadi Kendra</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shri Padmavati Krushi Aushadi Kendra – Seeds, Fertilizers, Pesticides and trusted farmer support in M K Hubli">
+<meta name="keywords" content="Krushi Kendra, Seeds, Fertilizer, Pesticide, M K Hubli, Google reviews">
+<meta property="og:title" content="Shri Padmavati Krushi Aushadi Kendra">
+<meta property="og:description" content="Trusted Agricultural Solutions for Farmers in M K Hubli">
+<meta property="og:image" content="https://lh3.googleusercontent.com/geougc-cs/ABOP9pvnPxhnrHqcYgLbZYZ8id25_6-iQZkpAChJZA-HWZrxFchLg8l5UU6RSOywoBtvHF-hABqFgmHQKhjzaZes9TbifnDRhs_TfA4JXSy3Cf8IyN4qtHfO3JMUXhyDaKRHCf8XhvGBmIgVmY4l=w336-h336-p">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#071a0d;color:#fff;line-height:1.6;overflow-x:hidden}
+
+/* Floating crop background */
+.crops-bg span{
+  position:fixed;
+  font-size:26px;
+  opacity:.15;
+  animation:floatUp 22s linear infinite;
+}
+@keyframes floatUp{
+  from{transform:translateY(110vh)}
+  to{transform:translateY(-120vh)}
+}
+.crops-bg span:nth-child(1){left:5%}
+.crops-bg span:nth-child(2){left:25%;animation-duration:18s}
+.crops-bg span:nth-child(3){left:45%;animation-duration:26s}
+.crops-bg span:nth-child(4){left:65%;animation-duration:20s}
+.crops-bg span:nth-child(5){left:85%;animation-duration:24s}
+
+/* Header */
+header{
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+              url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6") center/cover no-repeat;
+  padding:60px 20px;
+  text-align:center;
+}
+
+header .logo{
+  width:150px;
+  height:auto;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.5);
+  margin-bottom:20px;
+}
+
+header h1{font-size:48px;color:#7CFC98;margin-bottom:10px}
+header p{font-size:20px;opacity:.9;margin-bottom:20px}
+
+/* Buttons */
+.lang-btns button{
+  padding:8px 18px;margin:6px;border:none;border-radius:20px;cursor:pointer;font-weight:bold;
+  transition:0.3s;
+}
+.lang-btns button:hover{background:#7CFC98;color:#000}
+
+.btn{
+  display:inline-block;margin:10px;padding:14px 26px;border-radius:30px;color:#fff;text-decoration:none;font-weight:bold;transition:.3s
+}
+.btn:hover{transform:scale(1.1)}
+.whatsapp{background:#25d366}
+.call{background:#1565c0}
+.instagram{background:#e1306c}
+.google-review{background:#4285f4 !important}
+
+/* Sections */
+.section{text-align:center;background-size:cover;background-position:center;position:relative;}
+.overlay{background:rgba(0,0,0,.75);padding:80px 20px}
+.about{background-image:url("https://images.unsplash.com/photo-1523348837708-15d4a09cfac2")}
+.products{background-image:url("https://images.unsplash.com/photo-1500595046743-cd271d694d30")}
+.contact{background-image:url("https://images.unsplash.com/photo-1560493676-04071c5f467b")}
+
+/* Product cards */
+.cards{
+  max-width:1100px;margin:40px auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px
+}
+.card{
+  background:rgba(255,255,255,.15);
+  padding:24px;border-radius:18px;transition:.3s
+}
+.card:hover{background:rgba(124,252,152,.25);transform:translateY(-8px)}
+.card span{font-size:36px;display:block;margin-bottom:10px}
+
+/* Gallery */
+.slider{
+  max-width:900px;
+  margin:40px auto;
+  overflow:hidden;
+  border-radius:18px;
+  position:relative;
+}
+.slides{
+  display:flex;
+  transition:0.6s ease;
+}
+.slides img{
+  width:100%;
+  height:480px;
+  object-fit:cover;
+  flex-shrink:0;
+}
+
+/* Slider buttons */
+.nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:#000;
+  color:#7CFC98;
+  border:none;
+  font-size:30px;
+  padding:12px 18px;
+  border-radius:50%;
+  cursor:pointer;
+  z-index:10;
+}
+.nav:hover{background:#7CFC98;color:#000}
+.prev{left:15px}
+.next{right:15px}
+
+/* Dots */
+.dots{position:absolute;bottom:15px;width:100%;text-align:center}
+.dots span{
+  display:inline-block;width:12px;height:12px;margin:0 5px;
+  background:#aaa;border-radius:50%;cursor:pointer;transition:.3s
+}
+.dots span.active{background:#7CFC98;transform:scale(1.3)}
+
+/* Testimonials */
+.testimonials{
+  max-width:900px;margin:40px auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px
+}
+.testimonial{
+  background:rgba(255,255,255,.15);
+  padding:25px;border-radius:18px
+}
+.testimonial h4{color:#7CFC98;margin-bottom:10px}
+
+/* Map */
+.map iframe{
+  width:100%;
+  height:350px;
+  border-radius:16px;
+  border:0;
+  margin-top:20px
+}
+
+/* Sticky buttons */
+.sticky{
+  position:fixed;
+  right:15px;
+  bottom:15px;
+  z-index:999;
+}
+.sticky a{
+  display:block;
+  margin-top:10px;
+  padding:14px;
+  border-radius:50%;
+  font-size:20px;
+  color:#fff;
+  text-align:center;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#000;
+  font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<!-- Floating crop icons -->
+<div class="crops-bg">
+  <span>🌾</span><span>🌱</span><span>🌿</span><span>🌾</span><span>🌱</span>
+</div>
+
+<!-- Header -->
+<header>
+  <img src="https://lh3.googleusercontent.com/geougc-cs/ABOP9pvnPxhnrHqcYgLbZYZ8id25_6-iQZkpAChJZA-HWZrxFchLg8l5UU6RSOywoBtvHF-hABqFgmHQKhjzaZes9TbifnDRhs_TfA4JXSy3Cf8IyN4qtHfO3JMUXhyDaKRHCf8XhvGBmIgVmY4l=w336-h336-p" alt="Shri Padmavati Krushi Aushadi Kendra Logo" class="logo">
+
+  <h1 id="mainTitle"></h1>
+  <p id="subtitle"></p>
+
+  <div class="lang-btns">
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('kn')">ಕನ್ನಡ</button>
+    <button onclick="setLang('hi')">हिंदी</button>
+  </div>
+
+  <div class="action-buttons">
+    <a class="btn whatsapp" href="https://wa.me/918550047165">WhatsApp</a>
+    <a class="btn call" href="tel:+918550047165">Call</a>
+    <a class="btn instagram" href="https://www.instagram.com/shri_padmavati_krushi_kendra">Instagram</a>
+  </div>
+</header>
+
+<!-- About Section -->
+<section class="section about">
+  <div class="overlay">
+    <h2 id="aboutTitle"></h2>
+    <p id="aboutText"></p>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section class="section products">
+  <div class="overlay">
+    <h2 id="productTitle"></h2>
+    <div class="cards">
+      <div class="card"><span>🌱</span><div id="p1"></div></div>
+      <div class="card"><span>🧪</span><div id="p2"></div></div>
+      <div class="card"><span>🐛</span><div id="p3"></div></div>
+      <div class="card"><span>🍄</span><div id="p4"></div></div>
+      <div class="card"><span>📈</span><div id="p5"></div></div>
+      <div class="card"><span>🤝</span><div id="p6"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="section">
+  <div class="overlay">
+    <h2 id="galleryTitle"></h2>
+    <div class="slider">
+      <button class="nav prev" onclick="prevSlide()">❮</button>
+      <button class="nav next" onclick="nextSlide()">❯</button>
+
+      <div class="slides" id="slides">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipP76oWdC9aXc2iEh0DoROC7LG67mTiVpsbEIVUs=w1366-h611" alt="Shop interior view" />
+        <img src="https://www.agfoundation.org/imgz/_w1600/2023-11-01_12-07-59.jpg" alt="Agricultural products display" />
+        <img src="https://aztransmac2.asu.edu/images/majorGuides/agriculture.jpeg" alt="Seeds and fertilizers section" />
+        <img src="https://lh3.googleusercontent.com/p/AF1QipMfAIpM7pvsgriBarrSXpaiTJPadgty6ohzr4dv=w1366-h611" alt="Store front view" />
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerA68HxWxf3Tm2K7lPgqgbYR0-d9VefrXWpnbqI5C7WptSNrlKYHYS2Kk7hghr_EixiTS0h1N8WiEv5BP3nUr8j_ZOBpdo2tq1qkHhrPR2ZWeQTAmrqLUs4rEQqoVZpmkSZ59yjEz9qpLMT=w1366-h611" alt="Shop exterior" />
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepoLsJDwOptzH0_K_-YQEbDbH2a47vgND1Byi17PjFKHYYJBD646pyfTwJ6_ZQwpVw7wrnZ0sqePE8c60J9LlZ1eNMieYVbn0gSTszFrtDGx56KLmBFlv_KP8wjjQA1lyTAJX2IyjvVvB4=w1366-h611" alt="Store location view" />
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section WITH GOOGLE REVIEW BUTTON -->
+<section class="section">
+  <div class="overlay">
+    <h2 id="testTitle"></h2>
+    
+    <!-- GOOGLE REVIEW BUTTON ADDED HERE -->
+    <div style="margin: 20px 0;">
+      <a href="https://search.google.com/local/writereview?placeid=ChIJY3_6mFlFvzsRkcx4hvOh4dM" 
+         target="_blank" 
+         class="btn google-review">
+        ⭐ Write a Google Review
+      </a>
+    </div>
+    
+    <div class="testimonials">
+      <div class="testimonial"><h4 id="f1n"></h4><p id="f1t"></p></div>
+      <div class="testimonial"><h4 id="f2n"></h4><p id="f2t"></p></div>
+      <div class="testimonial"><h4 id="f3n"></h4><p id="f3t"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section contact">
+  <div class="overlay">
+    <h2 id="contactTitle"></h2>
+    <p id="address"></p>
+    
+    <!-- GOOGLE REVIEW BUTTON ALSO HERE AS BACKUP -->
+    <div style="margin: 20px 0;">
+      <a href="https://search.google.com/local/writereview?placeid=ChIJY3_6mFlFvzsRkcx4hvOh4dM" 
+         target="_blank" 
+         class="btn google-review">
+        ⭐ Leave Your Review
+      </a>
+    </div>
+    
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d380.5634953251024!2d74.6974163!3d15.7221266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf455998fa7f63%3A0xd3e1a1f38678cc91!2sShree%20Padmavati%20Krushi%20Aushadi%20Kendra!5e0!3m2!1sen!2sin!4v1706350000000"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="footerText"></footer>
+
+<!-- Sticky Buttons -->
+<div class="sticky">
+  <a class="whatsapp" href="https://wa.me/918550047165">💬</a>
+  <a class="call" href="tel:+918550047165">📞</a>
+</div>
+
+<script>
+const content={
+en:{
+mainTitle:"SHRI PADMAVATI KRUSHI AUSHADI KENDRA",
+subtitle:"Trusted Agricultural Solutions for Farmers",
+aboutTitle:"About Us",
+aboutText:"A trusted agriculture shop in M K Hubli providing quality inputs and expert guidance.",
+productTitle:"Our Products & Services",
+p1:"Seeds",p2:"Fertilizers",p3:"Pesticides",p4:"Fungicides",p5:"Growth Promoters",p6:"Farmer Support",
+galleryTitle:"Shop Gallery",
+testTitle:"What Farmers Say",
+f1n:"Ramesh Patil",f1t:"Best krushi kendra. Genuine products.",
+f2n:"Suresh Gowda",f2t:"Good guidance for crops.",
+f3n:"Mahadev Kulkarni",f3t:"Very helpful staff.",
+contactTitle:"Contact & Location",
+address:"NH-4 Service Road, Gandhinagar, M K Hubli",
+footerText:"© 2026 Shri Padmavati Krushi Aushadi Kendra"
+},
+kn:{
+mainTitle:"ಶ್ರೀ ಪದ್ಮಾವತಿ ಕೃಷಿ ಔಷಧಿ ಕೇಂದ್ರ",
+subtitle:"ರೈತರಿಗೆ ನಂಬಿಗಸ್ಥ ಪರಿಹಾರಗಳು",
+aboutTitle:"ನಮ್ಮ ಬಗ್ಗೆ",
+aboutText:"ಎಂ ಕೆ ಹುಬ್ಬಳ್ಳಿಯಲ್ಲಿರುವ ನಂಬಿಗಸ್ಥ ಕೃಷಿ ಅಂಗಡಿ.",
+productTitle:"ನಮ್ಮ ಉತ್ಪನ್ನಗಳು",
+p1:"ಬೀಜಗಳು",p2:"ಗೊಬ್ಬರಗಳು",p3:"ಕೀಟನಾಶಕಗಳು",p4:"ಶಿಲೀಂಧ್ರನಾಶಕಗಳು",p5:"ಬೆಳೆ ಉತ್ತೇಜಕಗಳು",p6:"ರೈತ ಸಹಾಯ",
+galleryTitle:"ಅಂಗಡಿ ಚಿತ್ರಗಳು",
+testTitle:"ರೈತರ ಅಭಿಪ್ರಾಯ",
+f1n:"ರಮೇಶ್ ಪಾಟೀಲ್",f1t:"ಅತ್ಯುತ್ತಮ ಕೃಷಿ ಅಂಗಡಿ.",
+f2n:"ಸುರೇಶ್ ಗೌಡ",f2t:"ಬೆಳೆಗಳಿಗೆ ಉತ್ತಮ ಮಾರ್ಗದರ್ಶನ.",
+f3n:"ಮಹಾದೇವ ಕುಲಕರ್ಣಿ",f3t:"ಸಹಕಾರಿ ಸಿಬ್ಬಂದಿ.",
+contactTitle:"ಸಂಪರ್ಕ",
+address:"ಎನ್ಎಚ್ 4, ಸರ್ವಿಸ್ ರಸ್ತೆ, ಗಾಂಧಿನಗರ, ಎಂ ಕೆ ಹುಬ್ಬಳ್ಳಿ, ಕರ್ನಾಟಕ 591118",
+footerText:"© 2026 ಶ್ರೀ ಪದ್ಮಾವತಿ ಕೃಷಿ ಔಷಧಿ ಕೇಂದ್ರ"
+},
+hi:{
+mainTitle:"श्री पद्मावती कृषि औषधि केंद्र",
+subtitle:"भरोसेमंद कृषि समाधान",
+aboutTitle:"हमारे बारे में",
+aboutText:"एम के हुबली की विश्वसनीय कृषि दुकान।",
+productTitle:"हमारे उत्पाद",
+p1:"बीज",p2:"उर्वरक",p3:"कीटनाशक",p4:"फफूंदनाशक",p5:"वृद्धि उत्पाद",p6:"किसान सहायता",
+galleryTitle:"दुकान गैलरी",
+testTitle:"किसानों की राय",
+f1n:"रमेश पाटिल",f1t:"बेहतरीन कृषि दुकान।",
+f2n:"सुरेश गौड़ा",f2t:"फसलों के लिए अच्छा मार्गदर्शन।",
+f3n:"महादेव कुलकर्णी",f3t:"बहुत सहयोगी स्टाफ।",
+contactTitle:"संपर्क",
+address:"एनएच 4, सर्विस रोड, गांधीनगर, एम के हुबली, कर्नाटक 591118",
+footerText:"© 2026 श्री पद्मावती कृषि औषधि केंद्र"
+}
+};
+
+function setLang(l){
+const c=content[l];
+mainTitle.innerText=c.mainTitle;
+subtitle.innerText=c.subtitle;
+aboutTitle.innerText=c.aboutTitle;
+aboutText.innerText=c.aboutText;
+productTitle.innerText=c.productTitle;
+p1.innerText=c.p1;p2.innerText=c.p2;p3.innerText=c.p3;
+p4.innerText=c.p4;p5.innerText=c.p5;p6.innerText=c.p6;
+galleryTitle.innerText=c.galleryTitle;
+testTitle.innerText=c.testTitle;
+f1n.innerText=c.f1n;f1t.innerText=c.f1t;
+f2n.innerText=c.f2n;f2t.innerText=c.f2t;
+f3n.innerText=c.f3n;f3t.innerText=c.f3t;
+contactTitle.innerText=c.contactTitle;
+address.innerText=c.address;
+footerText.innerText=c.footerText;
+}
+setLang("en");
+
+/* Slider JS */
+let idx=0;
+const slides=document.getElementById("slides");
+const dotsBox=document.getElementById("dots");
+const total=slides.children.length;
+
+for(let i=0;i<total;i++){
+  const d=document.createElement("span");
+  d.onclick=()=>goSlide(i);
+  dotsBox.appendChild(d);
+}
+const dots=dotsBox.children;
+
+function updateSlider(){
+  slides.style.transform=`translateX(-${idx*100}%)`;
+  for(let i=0;i<dots.length;i++){
+    dots[i].classList.toggle("active", i===idx);
+  }
+}
+
+function prevSlide(){ idx=(idx-1+total)%total; updateSlider(); }
+function nextSlide(){ idx=(idx+1)%total; updateSlider(); }
+function goSlide(i){ idx=i; updateSlider(); }
+updateSlider();
+</script>
+
+</body>
+</html>
